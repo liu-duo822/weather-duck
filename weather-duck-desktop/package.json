@@ -1,0 +1,15 @@
+{
+  "name": "weather-duck-desktop",
+  "version": "1.0.0",
+  "description": "赛博养鸭鸭 · 桌面天气挂件",
+  "main": "main.js",
+  "author": "Weather Duck",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . WeatherDuck --platform=win32 --arch=x64 --out=dist --icon=icon.ico --overwrite --ignore=dist --ignore=node_modules --ignore=web/index.html.backup"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}

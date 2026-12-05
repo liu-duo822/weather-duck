@@ -1,0 +1,19 @@
+# 依赖与构建产物（体积大，不入库）
+node_modules/
+dist/
+build/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# 临时与缓存
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+check.js
+
+# WorkBuddy 运行时文件
+.workbuddy/
+.wbapp_*.genie
