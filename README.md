@@ -40,7 +40,7 @@
 
 直接用浏览器打开仓库里的 [weather-duck/index.html](weather-duck/index.html)，或部署到任意静态托管。数据来自 [Open-Meteo](https://open-meteo.com/)（免密钥）。
 
-> 提示：仓库里的 `index.html` 点开看到的是**源码**。想直接看运行效果，请用本项目的在线演示链接，或把文件下载到本地后用浏览器打开。
+> 提示：仓库里的 `index.html` 点开看到的是**源码**。想直接看运行效果，打开**在线演示**：https://weather-duck.app.workbuddy.host/?sharecode=ZDRNTQGFWB （手机浏览器打开后「添加到主屏幕」即可当桌面小组件用）。
 
 手机「添加到主屏幕」后即可当桌面小组件用。
 
